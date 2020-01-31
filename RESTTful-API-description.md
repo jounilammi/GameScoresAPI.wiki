@@ -93,7 +93,7 @@ You can get a maximum of <strong>2 points in this section</strong>
 
 :pencil2: GameScores API is a web API that stores game score data. This data is stored into a database, which holds information of for example match score, player and game type.\
 The inspiration to create this API was when we needed a service that we could use to keep record of the squash games we play. We extended the idea to also other two-player or two-team games.\
- This API can be used to make an app that tracks match records and possibly looks up certain matches or follows things such as match history. The user of this API can also be a scoreboard which then can get a match result and visualize it. It provides a useful start for any scorekeeping application or for example a scoreboard at a sports center.
+This API can be used to make an app that tracks match records and possibly looks up certain matches or follows things such as match history. The user of this API can also be a scoreboard which then can get a match result and visualize it. It provides a useful start for any scorekeeping application or for example a scoreboard at a sports center.
 
 ## Main concepts and relations
 ---
