@@ -50,11 +50,11 @@ You can get a maximum of 8 points after completing this Chapter. More detailed e
 
 <bloquote>
 
-Describe the Web API briefly and comment which is the main functionality that it exposes to clients. Focus in the Web API not in the application which is using this API. Take into account that in the end, a WEB API is an encapsualted functionality as well as the interface to access that functionality. This section CANNOT include a description of an application or client that uses the API.  
+Describe the Web API briefly and comment which is the main functionality that it exposes to clients. Focus in the Web API not in the application which is using this API. Take into account that in the end, a WEB API is an encapsualted functionality as well as the interface to access that functionality. This section CANNOT include a description of an application or client that uses the API.
 
 Justify also why you want to implement this API. Comment why a developer would like to integrate this API into their application. Try to "sell" the API to your potential customers.
 
-A really short version of an overview for the RESTful Web API could be: 
+A really short version of an overview for the RESTful Web API could be:
 
 <em>“The discussion forum Web API offers different functionalities to structure non-real-time conversations among the people of a group about topics they are interested in certain topic. Messages are grouped in Threads, that at the same time are grouped in Topics. The messages are accessible to anyone, but posts can only be created by providing credentials of a registered user [...] Clients using this service may implement applications similar to [...]“</em>
 
@@ -91,7 +91,9 @@ You can get a maximum of <strong>2 points in this section</strong>
 
 ---
 
-:pencil2: *Write here your description*
+:pencil2: GameScores API is a web API stores game score data. This data is stored into a database, which holds information of for example match score, player and game type.\
+The inspiration to create this API was when we needed a service that we could use to keep record of the squash games we play. We extended the idea to also other two-player or two-team games.\
+ This API can be used to make an app that tracks match records and possibly looks up certain matches or follows things such as match history. The user of this API can also be a scoreboard which then can get a match result and visualize it.
 
 ## Main concepts and relations
 ---
@@ -103,13 +105,13 @@ You can get a maximum of <strong>2 points in this section</strong>
 <bloquote>
 <strong>Define</strong> the <strong>main concepts</strong> and describe the <strong>relations</strong> among them textually. Roughly, a concept is a real-world entity that is expected to be of interest to users. This section will be used in Deadline 3 to generate the list of resources. Students should remember that some of the concepts might not be a resource by themselves, but just a part of it (resource property). In this section, students should not describe the RESTful resources, but identify which are the main ideas of the API. Do not forget to include the relations among the concepts.
 
-A description of the main concepts for the Forum API could be: 
+A description of the main concepts for the Forum API could be:
 
 <em>"The API permits users send messages. The forum contains a list of categories and a list of users. Each category specifies a name, a description and a thread. A thread is [...]The forum may contain 0 or more categories… Each category may have 0 or more threads… Users can write and read messages to a forum thread. A user has a profile, basic information, activity information (stores, for instance, all the messages sent by a user, the messages marked as favorites). [...]The user history contains information of the last 30 messages sent by the user.[…]"</em>
 
 Include a diagram which shows easily the relations among concepts.
 
-This section is important because it outlines the concepts that you will later implement. In particular, the diagram defined here will follow you throughout the project report and you will be adding more details to it. 
+This section is important because it outlines the concepts that you will later implement. In particular, the diagram defined here will follow you throughout the project report and you will be adding more details to it.
 
 
 </bloquote>
@@ -180,7 +182,10 @@ In this section you can get a maximum of <strong>2 points</strong>
 
 
 
-:pencil2: *Write here your text*
+:pencil2:
+*First type of clients for the API are the players who want to keep track of their games. They can track their current game and see their past games to compare how they have been doing. They can track game scores, who wins and when the game takes place.
+
+Second type of clients are those who want to see a larger view of who are playing what games and details of those games. They can search games by players, game type and the date the game was played.
 
 
 
@@ -223,15 +228,24 @@ You can get a maximum of <strong>2.5 points</strong> in this secton:
 
 
 
-:pencil2: *Write here your text*
+:pencil2:
+*https://github.com/hyvonhan/Kyykka-Data-API/wiki Kyykka-Dapa-API is a Restful API which records the results of games of 'Kyykkä'. User adds a new game of kyykkä for two teams. While the game is played, the throws and scores of the game can be added to the API. The API also has a database where all the games statistics are stored and can be  viewed at a later time.
 
+This resembles our API in the way that a game is created and its scores and actions can be recorded there and viewed by anyone. Where the example API records data for only one game 'kyykkä', in our API the person can add a custom game or choose an existing one. Similar to us they have scores grouped for players.
+
+Another similar API to our project is https://github.com/MySportsFeeds In MySportsFeeds fans record information and scores of games. MySportsFeeds has data for sports games. For each game they have score, schechule and player information, which is very much what our API is going to have. Instead of having specific sport games to track, in our API a person can create a custom game if it can't be found in a list of existing games.
+
+*\
+Two clients:
+<li> An app that allows the user to add, remove and visualize game scores, players, games. Written in Python,
+command line interface or a TKinter GUI.</li>
+<li> A JavaScript </li>
 
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
-|||| 
+||Jouni Lammi||
+||Aleksi Sierilä||
+||Olli Törrönen||
+
