@@ -143,6 +143,8 @@ In this section you can get a maximum of <strong>1.5 points:</strong>
 
 :pencil2: *Write here your text and draw the diagram*
 
+<img src="uploads/relations_among_concepts.PNG"></img>
+
 
 
 ## API uses
@@ -183,6 +185,12 @@ In this section you can get a maximum of <strong>2 points</strong>
 
 
 :pencil2:
+*\
+Two clients:
+<li> An app that allows the user to add, remove and visualize game scores, players, games. Written in Python,
+command line interface or a TKinter GUI.</li>
+<li> A JavaScript </li>
+
 *First type of clients for the API are the players who want to keep track of their games. They can track their current game and see their past games to compare how they have been doing. They can track game scores, who wins and when the game takes place.
 
 Second type of clients are those who want to see a larger view of who are playing what games and details of those games. They can search games by players, game type and the date the game was played.
@@ -235,11 +243,7 @@ This resembles our API in the way that a game is created and its scores and acti
 
 Another similar API to our project is https://github.com/MySportsFeeds In MySportsFeeds fans record information and scores of games. MySportsFeeds has data for sports games. For each game they have score, schechule and player information, which is very much what our API is going to have. Instead of having specific sport games to track, in our API a person can create a custom game if it can't be found in a list of existing games.
 
-*\
-Two clients:
-<li> An app that allows the user to add, remove and visualize game scores, players, games. Written in Python,
-command line interface or a TKinter GUI.</li>
-<li> A JavaScript </li>
+
 
 
 ## Resources allocation
