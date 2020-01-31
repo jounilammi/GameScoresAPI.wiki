@@ -91,7 +91,7 @@ You can get a maximum of <strong>2 points in this section</strong>
 
 ---
 
-:pencil2: GameScores API is a web API stores game score data. This data is stored into a database, which holds information of for example match score, player and game type.\
+:pencil2: GameScores API is a web API that stores game score data. This data is stored into a database, which holds information of for example match score, player and game type.\
 The inspiration to create this API was when we needed a service that we could use to keep record of the squash games we play. We extended the idea to also other two-player or two-team games.\
  This API can be used to make an app that tracks match records and possibly looks up certain matches or follows things such as match history. The user of this API can also be a scoreboard which then can get a match result and visualize it. It provides a useful start for any scorekeeping application or for example a scoreboard at a sports center.
 
@@ -237,11 +237,11 @@ You can get a maximum of <strong>2.5 points</strong> in this secton:
 
 
 :pencil2:\
-https://github.com/hyvonhan/Kyykka-Data-API/wiki Kyykka-Dapa-API is a Restful API which records the results of games of 'Kyykkä'. User adds a new game of kyykkä for two teams. While the game is played, the throws and scores of the game can be added to the API. The API also has a database where all the games statistics are stored and can be  viewed at a later time.
+<li>https://github.com/hyvonhan/Kyykka-Data-API/wiki Kyykka-Dapa-API is a Restful API which records the results of games of 'Kyykkä'. User adds a new game of kyykkä for two teams. While the game is played, the throws and scores of the game can be added to the API. The API also has a database where all the games statistics are stored and can be  viewed at a later time.
 
-This resembles our API in the way that a game is created and its scores and actions can be recorded there and viewed by anyone. Where the example API records data for only one game 'kyykkä', in our API the person can add a custom game or choose an existing one. Similar to us they have scores grouped for players.
+This resembles our API in the way that a game is created and its scores and actions can be recorded there and viewed by anyone. Where the example API records data for only one game 'kyykkä', in our API the person can add a custom game or choose an existing one. Similar to us they have scores grouped for players.</li>
 
-Another similar API to our project is https://github.com/MySportsFeeds In MySportsFeeds fans record information and scores of games. MySportsFeeds has data for sports games. For each game they have score, schechule and player information, which is very much what our API is going to have. Instead of having specific sport games to track, in our API a person can create a custom game if it can't be found in a list of existing games.
+<li>Another similar API to our project is https://github.com/MySportsFeeds In MySportsFeeds fans record information and scores of games. MySportsFeeds has data for sports games. For each game they have score, schechule and player information, which is very much what our API is going to have. Instead of having specific sport games to track, in our API a person can create a custom game if it can't be found in a list of existing games.</li>
 
 
 
