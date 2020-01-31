@@ -93,7 +93,7 @@ You can get a maximum of <strong>2 points in this section</strong>
 
 :pencil2: GameScores API is a web API stores game score data. This data is stored into a database, which holds information of for example match score, player and game type.\
 The inspiration to create this API was when we needed a service that we could use to keep record of the squash games we play. We extended the idea to also other two-player or two-team games.\
- This API can be used to make an app that tracks match records and possibly looks up certain matches or follows things such as match history. The user of this API can also be a scoreboard which then can get a match result and visualize it.
+ This API can be used to make an app that tracks match records and possibly looks up certain matches or follows things such as match history. The user of this API can also be a scoreboard which then can get a match result and visualize it. It provides a useful start for any scorekeeping application or for example a scoreboard at a sports center.
 
 ## Main concepts and relations
 ---
@@ -141,9 +141,10 @@ In this section you can get a maximum of <strong>1.5 points:</strong>
 
 
 
-:pencil2: *Write here your text and draw the diagram*
+:pencil2: The API permits users track scores of two-player sports and games. A game has a list of matches that have been played. A match has players, a game, time, place, scores and the winner. Players take part in matches. A player has a name, ID and a list of matches that the player has taken part in.
 
-<img src="uploads/relations_among_concepts.PNG"></img>
+<img src="uploads/relations_among_concepts.PNG"></img>\
+Relations among the concepts
 
 
 
@@ -187,13 +188,13 @@ In this section you can get a maximum of <strong>2 points</strong>
 :pencil2:
 *\
 Two clients:
-<li> An app that allows the user to add, remove and visualize game scores, players, games. Written in Python,
-command line interface or a TKinter GUI.</li>
-<li> A JavaScript </li>
+<li> First client is an app that allows the user to add, remove and show game scores, players, games. Written in Python, command line interface or a TKinter GUI.
+It allows for the user to keep track of their games. They can track their current game and see their past games to compare how they have been doing.They can see who wins and when the game takes place.
+The web API can be used so that the client makes HTTP PUT requests when they want to create a game score or update an existing game, and HTTP GET requests when they want to view the scores. </li>
 
-*First type of clients for the API are the players who want to keep track of their games. They can track their current game and see their past games to compare how they have been doing. They can track game scores, who wins and when the game takes place.
 
-Second type of clients are those who want to see a larger view of who are playing what games and details of those games. They can search games by players, game type and the date the game was played.
+<li> The second clent is a web based score table for a sports center. It automatically polls data from the API with HTTP GET requests and visualizes it on the screen. It is easy to use as it only requires a fullscreen web browser and very little setup.</li>
+
 
 
 
@@ -249,7 +250,10 @@ Another similar API to our project is https://github.com/MySportsFeeds In MySpor
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-||Jouni Lammi||
-||Aleksi Sierilä||
-||Olli Törrönen||
+|Main concepts and relations|Jouni Lammi|2 hours|
+|API Uses|Jouni Lammi|2 hours|
+|Related work|Aleksi Sierilä|3 hours|
+|API uses|Aleksi Sierilä|1 hours|
+|UML Diagram|Olli Törrönen|2 hours|
+|RESTful API description|Olli Törrönen|2 hours|
 
