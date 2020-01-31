@@ -239,9 +239,11 @@ You can get a maximum of <strong>2.5 points</strong> in this secton:
 :pencil2:
 <li><a href="https://github.com/hyvonhan/Kyykka-Data-API/wiki"> Kyykka-Data-API</a>  is a Restful API which records the results of games of 'Kyykkä'. User adds a new game of kyykkä for two teams. While the game is played, the throws and scores of the game can be added to the API. The API also has a database where all the games statistics are stored and can be  viewed at a later time.
 
-This resembles our API in the way that a game is created and its scores and actions can be recorded there and viewed by anyone. Where the example API records data for only one game 'kyykkä', in our API the person can add a custom game or choose an existing one. Similar to us they have scores grouped for players.</li>\ Kyykka-Data-API could be used in a mobile app. This allows easy score saving right after or during the match.
+This resembles our API in the way that a game is created and its scores and actions can be recorded there and viewed by anyone. Where the example API records data for only one game 'kyykkä', in our API the person can add a custom game or choose an existing one. Similar to us they have scores grouped for players.</li>\
+Kyykka-Data-API could be used in a mobile app. This allows easy score saving right after or during the match.
 
-<li>Another similar API to our project is a Restful api <a href="https://github.com/MySportsFeeds"> MySportsFeeds</a>. In MySportsFeeds fans record information and scores of games. MySportsFeeds has data for sports games. For each game they have score, schechule and player information, which is very much what our API is going to have. Instead of having specific sport games to track, in our API a person can create a custom game if it can't be found in a list of existing games.</li>\
+<li>Another similar API to our project is a Restful api <a href="https://github.com/MySportsFeeds"> MySportsFeeds</a>. In MySportsFeeds fans record information and scores of games. MySportsFeeds has data for sports games. For each game they have score, schechule and player information, which is very much what our API is going to have. Instead of having specific sport games to track, in our API a person can create a custom game if it can't be found in a list of existing games.</li>  
+
 MySportsFeed API could be used for example by a news website scoreboard. This would allow a visualization of a sport data.
 
 
