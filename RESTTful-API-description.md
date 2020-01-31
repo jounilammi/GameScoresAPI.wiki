@@ -236,7 +236,7 @@ You can get a maximum of <strong>2.5 points</strong> in this secton:
 
 
 
-:pencil2:\
+:pencil2:
 <li>https://github.com/hyvonhan/Kyykka-Data-API/wiki Kyykka-Dapa-API is a Restful API which records the results of games of 'Kyykkä'. User adds a new game of kyykkä for two teams. While the game is played, the throws and scores of the game can be added to the API. The API also has a database where all the games statistics are stored and can be  viewed at a later time.
 
 This resembles our API in the way that a game is created and its scores and actions can be recorded there and viewed by anyone. Where the example API records data for only one game 'kyykkä', in our API the person can add a custom game or choose an existing one. Similar to us they have scores grouped for players.</li>
