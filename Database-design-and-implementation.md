@@ -111,6 +111,7 @@ You can get a maximum of 3 points after completing this section.
 
 <h3> Person </h3>
 Person table where the information of a players are stored
+
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|integer|>0|Unique player id|Primary key|primary key|
@@ -123,6 +124,7 @@ Person table where the information of a players are stored
 
 <h3> Match </h3>
 Match table where the information of played maches are stored
+
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|integer|>0|Unique player id|Primary key|primary key|
@@ -138,6 +140,7 @@ Match table where the information of played maches are stored
 
 <h3> Player </h3>
 Player table that is many-to-many connection for persons and games table
+
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |person_id|integer|>0|unique player id|unique|foreign key|
@@ -146,6 +149,7 @@ Player table that is many-to-many connection for persons and games table
 
 <h3> Game </h3>
 Game table which informs what game type is played i.e. soccer, tennis, CS-GO etc.
+
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|integer|>0|unique game id|unique|foreign key|
