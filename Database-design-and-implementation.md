@@ -109,6 +109,7 @@ You can get a maximum of 3 points after completing this section.
 :pencil2: *The table can have the following structure*
 
 Person table where the information of a players are stored
+<h2> Person </h2>
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
@@ -120,6 +121,7 @@ Person table where the information of a players are stored
 |description|string|max 256 char|short custon description|nullable|-| 
 
 Match table where the information of played maches are stored
+<h2> Match </h2>
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
@@ -134,6 +136,7 @@ Match table where the information of played maches are stored
 |comments|string|max 256 char|notes about the game|nullable|-| 
 
 Player table that is many-to-many connection for persons and games table
+<h2> Player </h2>
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
@@ -141,6 +144,7 @@ Player table that is many-to-many connection for persons and games table
 |game_id|integer|>0|unique game id|unique|foreign key| 
 
 Game table which informs what game type is played i.e. soccer, tennis, CS-GO etc.
+<h2> Game </h2>
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
