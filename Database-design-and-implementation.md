@@ -108,14 +108,51 @@ You can get a maximum of 3 points after completing this section.
 
 :pencil2: *The table can have the following structure*
 
+Person table where the information of a players are stored
+
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|Name of the attribute|Attribute type|Values that the type can take|Description of the attribute|Uniquenes, default...| keys and foreign keys|
-||||||| 
-||||||| 
-||||||| 
+|id|integer|>0|Unique player id|Primary key|primary key|
+|username|string|max 64 char|players username|Unique|-| 
+|first_name|string|max 64 char|players first name|default|-| 
+|last_name|String|max 64 char|players last name|default|-| 
+|birthdate|string|max 64 char|players birthdate|nullable|-| 
+|description|string|max 256 char|short custon description|nullable|-| 
+
+Match table where the information of played maches are stored
+
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|id|integer|>0|Unique player id|Primary key|primary key|
+|game|string|max 64 char|name of the game|Unique|-| 
+|place|string|max 64 char|place where the game is played||| 
+|time|String|max 32 char|date and time of match||| 
+|player1_id|Integer|>0|first players id|unique|foreign key| 
+|player2_id|Integer|>0|second players id|unique|foreign key|
+|player1_score|float|any|first players score|default|-| 
+|player2_score|float|any|second players score|defailt|-| 
+|comments|string|max 256 char|notes about the game|nullable|-| 
+
+Player table that is many-to-many connection for persons and games table
+
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|person_id|integer|>0|unique player id|unique|foreign key|
+|game_id|integer|>0|unique game id|unique|foreign key| 
+
+Game table which informs what game type is played i.e. soccer, tennis, CS-GO etc.
+
+|**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
+|:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
+|id|integer|>0|unique game id|unique|foreign key|
+|name|string|max 64 char|name of the game|unique|-|
+|score_type|integer|1,2|1=higher score wins, 2=lower score wins|default|-| 
+
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
+
+<img src="uploads/gamescoretable.JPG"></img>\
+
 
 ## Database implementation
 ---
