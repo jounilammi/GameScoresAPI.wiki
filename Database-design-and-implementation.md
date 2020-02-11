@@ -108,9 +108,9 @@ You can get a maximum of 3 points after completing this section.
 
 :pencil2: *The table can have the following structure*
 
-Person table where the information of a players are stored
-<h2> Person </h2>
 
+<h3> Person </h3>
+Person table where the information of a players are stored
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|integer|>0|Unique player id|Primary key|primary key|
@@ -120,9 +120,9 @@ Person table where the information of a players are stored
 |birthdate|string|max 64 char|players birthdate|nullable|-| 
 |description|string|max 256 char|short custon description|nullable|-| 
 
-Match table where the information of played maches are stored
-<h2> Match </h2>
 
+<h3> Match </h3>
+Match table where the information of played maches are stored
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|integer|>0|Unique player id|Primary key|primary key|
@@ -135,17 +135,17 @@ Match table where the information of played maches are stored
 |player2_score|float|any|second players score|defailt|-| 
 |comments|string|max 256 char|notes about the game|nullable|-| 
 
-Player table that is many-to-many connection for persons and games table
-<h2> Player </h2>
 
+<h3> Player </h3>
+Player table that is many-to-many connection for persons and games table
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |person_id|integer|>0|unique player id|unique|foreign key|
 |game_id|integer|>0|unique game id|unique|foreign key| 
 
-Game table which informs what game type is played i.e. soccer, tennis, CS-GO etc.
-<h2> Game </h2>
 
+<h3> Game </h3>
+Game table which informs what game type is played i.e. soccer, tennis, CS-GO etc.
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|integer|>0|unique game id|unique|foreign key|
