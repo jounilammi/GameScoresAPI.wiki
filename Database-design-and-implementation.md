@@ -143,8 +143,8 @@ Player table that is many-to-many connection for persons and games table
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|person_id|integer|>0|unique player id|-|foreign key|
-|game_id|integer|>0|unique game id|-|foreign key|
+|person_id|integer|>0|unique player id|-|Primary key, foreign key references Person.id|
+|game_id|integer|>0|unique game id|-|Primary key, foreign key references Game.id|
 
 
 <h3> Game </h3>
@@ -295,8 +295,12 @@ In this section you can get a maximum of 3.5 points.
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-||||
-||||
-||||
-||||
-||||
+|Database design|Aleksi Sierilä|3|
+|Database design|Olli Törrönen|3|
+|Database design|Jouni Lammi|3|
+|Database implementation|Aleksi Sierilä|3|
+|Database implementation|Olli Törrönen|9|
+|Database implementation|Jouni Lammi|13|
+|Tests implementation|Aleksi Sierilä|2|
+|Tests implementation|Olli Törrönen|5|
+|Tests implementation|Jouni Lammi|1|
