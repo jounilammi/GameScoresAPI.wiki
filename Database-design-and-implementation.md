@@ -159,7 +159,9 @@ Game table which informs what game type is played i.e. soccer, tennis, CS-GO etc
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
 
-<img src="uploads/gamescoretable.JPG"></img>\
+<img src="uploads/gamescoretable.JPG"></img>
+
+<br/><br/>
 
 
 ## Database implementation
