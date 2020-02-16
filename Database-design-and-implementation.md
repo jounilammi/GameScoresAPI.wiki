@@ -116,8 +116,8 @@ Person table where the information of a players are stored
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|integer|>0|Unique player id|Primary key|primary key|
 |username|string|max 64 char|players username|Unique|-|
-|first_name|string|max 64 char|players first name|default|-|
-|last_name|String|max 64 char|players last name|default|-|
+|first_name|string|max 64 char|players first name||-|
+|last_name|String|max 64 char|players last name||-|
 |birthdate|string|max 64 char|players birthdate|nullable|-|
 |description|string|max 256 char|short custon description|nullable|-|
 
@@ -133,8 +133,8 @@ Match table where the information of played maches are stored
 |time|String|max 32 char|date and time of match|||
 |player1_id|Integer|>0|first players id|-|foreign key, references Person.id|
 |player2_id|Integer|>0|second players id|- |foreign key, references Person.id|
-|player1_score|float|any|first players score|default|-|
-|player2_score|float|any|second players score|default|-|
+|player1_score|float|any|first players score|default=0|-|
+|player2_score|float|any|second players score|default=0|-|
 |comments|string|max 256 char|notes about the game|nullable|-|
 
 
