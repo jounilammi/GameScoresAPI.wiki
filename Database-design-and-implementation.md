@@ -96,7 +96,7 @@ You can get a maximum of 3 points after completing this section.
 <li>Details for attributes are provided (datatype, default value, characteristics etc.): <strong>0.5</strong></li>
 <li>Foreign keys follow the relationship diagram from deadline 1: <strong>1.0</strong>
 	<ul></li>
-		if necessary, you can update your diagram 
+		if necessary, you can update your diagram
 	</li></ul>
 </li>
 </ul>
@@ -115,11 +115,11 @@ Person table where the information of a players are stored
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|integer|>0|Unique player id|Primary key|primary key|
-|username|string|max 64 char|players username|Unique|-| 
-|first_name|string|max 64 char|players first name|default|-| 
-|last_name|String|max 64 char|players last name|default|-| 
-|birthdate|string|max 64 char|players birthdate|nullable|-| 
-|description|string|max 256 char|short custon description|nullable|-| 
+|username|string|max 64 char|players username|Unique|-|
+|first_name|string|max 64 char|players first name|default|-|
+|last_name|String|max 64 char|players last name|default|-|
+|birthdate|string|max 64 char|players birthdate|nullable|-|
+|description|string|max 256 char|short custon description|nullable|-|
 
 
 <h3> Match </h3>
@@ -128,14 +128,14 @@ Match table where the information of played maches are stored
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|integer|>0|Unique player id|Primary key|primary key|
-|game|string|max 64 char|name of the game|Unique|-| 
-|place|string|max 64 char|place where the game is played||| 
-|time|String|max 32 char|date and time of match||| 
-|player1_id|Integer|>0|first players id|unique|foreign key| 
-|player2_id|Integer|>0|second players id|unique|foreign key|
-|player1_score|float|any|first players score|default|-| 
-|player2_score|float|any|second players score|defailt|-| 
-|comments|string|max 256 char|notes about the game|nullable|-| 
+|game|string|max 64 char|name of the game|- |foreign key, references Game.id|
+|place|string|max 64 char|place where the game is played|||
+|time|String|max 32 char|date and time of match|||
+|player1_id|Integer|>0|first players id|-|foreign key, references Person.id|
+|player2_id|Integer|>0|second players id|- |foreign key, references Person.id|
+|player1_score|float|any|first players score|default|-|
+|player2_score|float|any|second players score|default|-|
+|comments|string|max 256 char|notes about the game|nullable|-|
 
 
 <h3> Player </h3>
@@ -143,8 +143,8 @@ Player table that is many-to-many connection for persons and games table
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|person_id|integer|>0|unique player id|unique|foreign key|
-|game_id|integer|>0|unique game id|unique|foreign key| 
+|person_id|integer|>0|unique player id|-|foreign key|
+|game_id|integer|>0|unique game id|-|foreign key|
 
 
 <h3> Game </h3>
@@ -152,9 +152,9 @@ Game table which informs what game type is played i.e. soccer, tennis, CS-GO etc
 
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
-|id|integer|>0|unique game id|unique|foreign key|
+|id|integer|>0|unique game id|unique|primary key|
 |name|string|max 64 char|name of the game|unique|-|
-|score_type|integer|1,2|1=higher score wins, 2=lower score wins|default|-| 
+|score_type|integer|1,2|1=higher score wins, 2=lower score wins|default|-|
 
 
 :pencil2: *Do not forget to include a diagram presenting the relations*
@@ -175,7 +175,7 @@ Game table which informs what game type is played i.e. soccer, tennis, CS-GO etc
 <li>The ORM models and functions</li>
 <li>A <var>.sql dump</var> of a database or the <var>.db file</var> (if you are using SQlite). You must provide a populated database in order to test your models.</li>
 <li>The scripts used to generate your database (if any)</li>
-<li>If you are using python, the requirements.txt file.</li> 
+<li>If you are using python, the requirements.txt file.</li>
 
 <li>A README.md file containing:
 	<ul>
@@ -290,11 +290,11 @@ In this section you can get a maximum of 3.5 points.
 :pencil2: *You do not need to write anything here. Just complete the implementation*
 
 ---
-## Resources allocation 
+## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
-|||| 
+||||
+||||
+||||
+||||
+||||
