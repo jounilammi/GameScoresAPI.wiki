@@ -303,4 +303,4 @@ In this section you can get a maximum of 3.5 points.
 |Database implementation|Jouni Lammi|13|
 |Tests implementation|Aleksi Sierilä|2|
 |Tests implementation|Olli Törrönen|5|
-|Tests implementation|Jouni Lammi|1|
+|Tests implementation|Jouni Lammi|3|
