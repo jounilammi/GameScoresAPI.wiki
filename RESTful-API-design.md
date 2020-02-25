@@ -115,10 +115,14 @@ You can get a maximum of 2.5 points after completing this section.
 
 :pencil2: *This table might serve you as a guide*
 
-|  Resource name       | Resource url | Resource description |
-|:-------------------: |:------------:|:--------------------:|
-|Resource Name 1       |              |                      |
-|Resource Name 2       |              |                      |
+|  Resource name       | Resource url        | Resource description            |
+|:-------------------: |:-------------------:|:-------------------------------:|
+|player collection     |api/players/         |Collection of players            |
+|player item           |api/players/{player}/|A single player in the collection|
+|match collection      |api/matches/         |Collection of matches            |
+|match item            |api/matches/{match}/ |A single match in the collection |
+|game collection       |api/games/           |Collection of games              |
+|game item             |api/games/{game}/    |A single game in the collection  |
 
 
 :pencil2: *Draw here your state machine diagram*
@@ -161,13 +165,14 @@ ___
 
 :pencil2: *This table might serve you as a guide*
 
-|         | **GET**|**PUT**|**PATCH**|**POST**|**DELETE**|
-|:------: |:------:|:-----:|:-------:|:------:|:--------:|
-|Resource Name 1|||||| 
-|Resource Name 2||||||  
-|Resource Name 3||||||  
-|Resource Name 4|||||| 
-|Resource Name 5||||||  
+|**Resource name**| **GET**|**POST**|**PUT**|**DELETE**|
+|:------:|:------:|:-----:|:-------:|:--------:|
+|player collection|X|X| | | 
+|player item|X| |X||X|  
+|match collection|X|X| | |  
+|match item|X| |X| |X| 
+|game collection|X|X| | |
+|game item|X| |X|X|  
 
 ~~:pencil2: *Do not forget to include the sequence diagram*~~
 
