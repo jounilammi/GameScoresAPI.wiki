@@ -116,7 +116,7 @@ You can get a maximum of 2.5 points after completing this section.
 :pencil2: *This table might serve you as a guide*
 
 |  Resource name       | Resource url        | Resource description            |
-|:-------------------: |:-------------------:|:-------------------------------:|
+|:---------------------|:--------------------|:--------------------------------|
 |player collection     |api/players/         |Collection of players            |
 |player item           |api/players/{player}/|A single player in the collection|
 |match collection      |api/matches/         |Collection of matches            |
@@ -166,7 +166,7 @@ ___
 :pencil2: *This table might serve you as a guide*
 
 |**Resource name**| **GET**|**POST**|**PUT**|**DELETE**|
-|:------:|:------:|:-----:|:-------:|:--------:|
+|:-------|:------:|:------:|:-------:|:--------:|
 |player collection|X|X| | | 
 |player item|X| |X||X|  
 |match collection|X|X| | |  
