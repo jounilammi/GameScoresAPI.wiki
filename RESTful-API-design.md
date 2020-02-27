@@ -168,9 +168,9 @@ ___
 |**Resource name**| **GET**|**POST**|**PUT**|**DELETE**|
 |:-------|:------:|:------:|:-------:|:--------:|
 |player collection|X|X| | | 
-|player item|X| |X||X|  
+|player item|X| |X|X|  
 |match collection|X|X| | |  
-|match item|X| |X| |X| 
+|match item|X| |X|X| 
 |game collection|X|X| | |
 |game item|X| |X|X|  
 
