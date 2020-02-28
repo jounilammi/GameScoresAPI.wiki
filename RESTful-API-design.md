@@ -122,6 +122,8 @@ You can get a maximum of 2.5 points after completing this section.
 
 
 :pencil2: *Draw here your state machine diagram*
+<img src="uploads/state_diagram.png"></img>
+
 
 
 
@@ -163,11 +165,11 @@ ___
 
 |         | **GET**|**PUT**|**PATCH**|**POST**|**DELETE**|
 |:------: |:------:|:-----:|:-------:|:------:|:--------:|
-|Resource Name 1|||||| 
-|Resource Name 2||||||  
-|Resource Name 3||||||  
-|Resource Name 4|||||| 
-|Resource Name 5||||||  
+|Resource Name 1||||||
+|Resource Name 2||||||
+|Resource Name 3||||||
+|Resource Name 4||||||
+|Resource Name 5||||||
 
 ~~:pencil2: *Do not forget to include the sequence diagram*~~
 
@@ -182,7 +184,7 @@ ___
 
 <bloquote>
 <p>Use any of the tools presented in Exercise 2 and 3 (e.g. Apiary) to document the API. Follow the format specified in that exercise also.
-You can take the <a href="https://developer.paypal.com/docs/api/">Paypal REST API</a> or <a href="http://docs.tvflix.apiary.io/">TVflix service REST API</a> (created by previous year students) as a model. 
+You can take the <a href="https://developer.paypal.com/docs/api/">Paypal REST API</a> or <a href="http://docs.tvflix.apiary.io/">TVflix service REST API</a> (created by previous year students) as a model.
 
 
 For all resources you must cover:
@@ -190,7 +192,7 @@ For all resources you must cover:
 <li>The possible HTTP methods exposed by this resource</li>
 <li>The headers in the request and responses</li>
 <li>The media type utilized (in the response Content-Type header). If you are utilizing your own media-type you must describe it in the section Own media type implementation.</li>
-<li>If you are using an hypermedia type you must provide the profile utilized, including. 
+<li>If you are using an hypermedia type you must provide the profile utilized, including.
 <ul>
 <li>Link relations. Include methods and format of the requests if they are defined in the media type. Use as much as possible IANA defined relations.</li>
 <li>Semantic descriptors. If you utilize a descriptor used in some other profile (e.g. <a href="http://schema.org/docs/schemas.html">schema.org</a>) provide the link. </li>
@@ -299,7 +301,7 @@ You can get a maximum of 8 points in this section:
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
-|||| 
+||||
+||||
+||||
+||||
