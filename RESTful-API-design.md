@@ -167,24 +167,14 @@ ___
 
 :pencil2: *This table might serve you as a guide*
 
-<<<<<<< HEAD
-|         | **GET**|**PUT**|**PATCH**|**POST**|**DELETE**|
-|:------: |:------:|:-----:|:-------:|:------:|:--------:|
-|Resource Name 1||||||
-|Resource Name 2||||||
-|Resource Name 3||||||
-|Resource Name 4||||||
-|Resource Name 5||||||
-=======
 |**Resource name**| **GET**|**POST**|**PUT**|**DELETE**|
 |:-------|:------:|:------:|:-------:|:--------:|
-|player collection|X|X| | | 
-|player item|X| |X|X|  
-|match collection|X|X| | |  
-|match item|X| |X|X| 
+|player collection|X|X| | |
+|player item|X| |X|X|
+|match collection|X|X| | |
+|match item|X| |X|X|
 |game collection|X|X| | |
-|game item|X| |X|X|  
->>>>>>> db77939ab873e08050590c9e8b6deebf01de2d98
+|game item|X| |X|X|
 
 ~~:pencil2: *Do not forget to include the sequence diagram*~~
 
