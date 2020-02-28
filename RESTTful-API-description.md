@@ -189,7 +189,7 @@ In this section you can get a maximum of <strong>2 points</strong>
 Two clients:
 <li> First client is an app that allows the user to add, remove and show game scores, players, games. Written in Python, command line interface or a TKinter GUI.
 It allows for the user to keep track of their games. They can track their current game and see their past games to compare how they have been doing.They can see who wins and when the game takes place.
-The web API can be used so that the client makes HTTP PUT requests when they want to create a game score or update an existing game, and HTTP GET requests when they want to view the scores. </li>
+The web API can be used so that the client makes HTTP POST requests when they want to create a game score or update an existing game, and HTTP GET requests when they want to view the scores. </li>
 
 
 <li> The second clent is a web based score table for a sports center. It automatically polls data from the API with HTTP GET requests and visualizes it on the screen. It is easy to use as it only requires a fullscreen web browser and very little setup.</li>
