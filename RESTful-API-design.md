@@ -117,8 +117,8 @@ You can get a maximum of 2.5 points after completing this section.
 
 |  Resource name       | Resource url        | Resource description            |
 |:---------------------|:--------------------|:--------------------------------|
-|player collection     |api/players/         |Collection of players            |
-|player item           |api/players/{player}/|A single player in the collection|
+|person collection     |api/persons/         |Collection of persons            |
+|person item           |api/persons/{person}/|A single person in the collection|
 |match collection      |api/matches/         |Collection of matches            |
 |match item            |api/matches/{match}/ |A single match in the collection |
 |game collection       |api/games/           |Collection of games              |
@@ -169,8 +169,8 @@ ___
 
 |**Resource name**| **GET**|**POST**|**PUT**|**DELETE**|
 |:-------|:------:|:------:|:-------:|:--------:|
-|player collection|X|X| | |
-|player item|X| |X|X|
+|person collection|X|X| | |
+|person item|X| |X|X|
 |match collection|X|X| | |
 |match item|X| |X|X|
 |game collection|X|X| | |
