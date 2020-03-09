@@ -128,7 +128,7 @@ Match table where the information of played maches are stored
 |**Name** | **Type**|**Restrictions**|**Description**|**Characteristics** | **Links**|
 |:------: |:-------:|:--------------:|:-------------:|:-----------------: |:--------:|
 |id|integer|>0|Unique player id|Primary key|primary key|
-|game|string|max 64 char|name of the game|- |foreign key, references Game.id|
+|game|Integer|>0|ID of the game|- |foreign key, references Game.id|
 |place|string|max 64 char|place where the game is played|||
 |time|String|max 32 char|date and time of match|||
 |player1_id|Integer|>0|first players id|-|foreign key, references Person.id|
