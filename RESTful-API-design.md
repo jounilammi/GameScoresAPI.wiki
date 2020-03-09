@@ -302,7 +302,13 @@ You can get a maximum of 8 points in this section:
 
 :pencil2: *Write here your text*
 
-hghhhhhh
+GameScoresAPI has six different resources. These resources can be seen in the figures and tables presented above this given task. These resources are "Games", "Game", "Matches", "Match", "Persons" and "Person". Each of these resources has a own unique URI and they are accessible by using this URI as the REST principle suggests. These resources can be accessed for example by using a URI "/api/games/{id}/", this will give a access to a specific game by using the given "{id}".  
+
+Given REST principles are "Addressability", "Uniform interface", "Connectedness" and "Statlessness". This API completes the "Uniform interface" principle because it uses standard URI to identify resources (JSON documents). Because the used resource document format is JSON it also fulfills "Multipurpose Internet Mail Extensions" standard. In addition to this the GameScoresAPI uses the standard HTTP for communication. For example all actions will happen based on this (GET, PUT, POST, DELETE). Also a hypermedia documentation is used to inform the client about possible actions. Apiary is used for this documentation.
+
+The REST principle "Connectedness" is fulfilled, because all the resources link to each other as visible in the Apiary documentation and the image above which illustrates how the resources are linked to each other.
+
+The rest principle "Statlessness" is included in this API, since the HTTP requests given by a client are fulfilled and they hold the required information for the request. 
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
