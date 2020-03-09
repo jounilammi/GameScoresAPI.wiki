@@ -308,7 +308,7 @@ Given REST principles are "Addressability", "Uniform interface", "Connectedness"
 
 The REST principle "Connectedness" is fulfilled, because all the resources link to each other as visible in the Apiary documentation and the image above which illustrates how the resources are linked to each other.
 
-The rest principle "Statlessness" is included in this API, since the HTTP requests given by a client are fulfilled and they hold the required information for the request. 
+The rest principle "Statlessness" is included in this API, since the HTTP requests given by a client are fulfilled and they hold the required information for the requests. 
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
