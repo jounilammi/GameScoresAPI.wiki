@@ -313,7 +313,7 @@ The rest principle "Statlessness" is included in this API, since the HTTP reques
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|Apiary/Wiki|||
-|Apiary/Wiki|||
-|Apiary/Wiki|||
+|Apiary/Wiki|Aleksi Sierilä||
+|Apiary/Wiki|Jouni Lammi||
+|Apiary/Wiki|Olli Törrönen||
 ||||
