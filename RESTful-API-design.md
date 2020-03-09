@@ -266,7 +266,7 @@ https://gamescoresapi1.docs.apiary.io/
 Explain briefly how your API meets REST principles. Focus specially in the four principles: <strong>Addressability, Uniform interface, Connectedness, Statlessness</strong>
 
 </bloquote>
-
+gggggg
 </details>
 
 ---
