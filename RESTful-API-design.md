@@ -308,7 +308,7 @@ Given REST principles are "Addressability", "Uniform interface", "Connectedness"
 
 The REST principle "Connectedness" is fulfilled, because all the resources link to each other as visible in the Apiary documentation and the image above which illustrates how the resources are linked to each other.
 
-The rest principle "Statlessness" is included in this API, since the HTTP requests given by a client are fulfilled and they hold the required information for the requests. 
+The rest principle "Statlessness" is included in this API, since the HTTP requests given by a client are fulfilled and they hold the required information for the requests. As the wiki task stated "isolated resource is a resource that either is not linked to from anywhere, or doesn't contain links itself", and we do not have a resource which would be isolated.
 
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
