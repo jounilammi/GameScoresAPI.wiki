@@ -200,8 +200,8 @@ In this section you can get a maximum of <strong>14</strong> points:
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
+|Documentation fixing|Jouni|1h| 
+|API implementation|Jouni|2.5h| 
 |||| 
 |||| 
 |||| 
