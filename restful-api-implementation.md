@@ -74,8 +74,16 @@ A list of all implemented resources. Consider that not all resources that you ha
 
 
 
-:pencil2: *Write here your text*
+:pencil2: 
 
+|  Resource name       | Resource url        | Resource description            |
+|:---------------------|:--------------------|:--------------------------------|
+|person collection     |api/persons/         |Collection of persons            |
+|person item           |api/persons/{person}/|A single person in the collection|
+|match collection      |api/matches/         |Collection of matches            |
+|match item            |api/matches/{match}/ |A single match in the collection |
+|game collection       |api/games/           |Collection of games              |
+|game item             |api/games/{game}/    |A single game in the collection  |
 
 
 ## Resources implementation
