@@ -76,14 +76,14 @@ A list of all implemented resources. Consider that not all resources that you ha
 
 :pencil2: 
 
-|  Resource name       | Resource url        | Resource description            |
-|:---------------------|:--------------------|:--------------------------------|
-|person collection     |api/persons/         |Collection of persons            |
-|person item           |api/persons/{person}/|A single person in the collection|
-|match collection      |api/matches/         |Collection of matches            |
-|match item            |api/matches/{match}/ |A single match in the collection |
-|game collection       |api/games/           |Collection of games              |
-|game item             |api/games/{game}/    |A single game in the collection  |
+|**Resource name**| **GET**|**POST**|**PUT**|**DELETE**|
+|:-------|:------:|:------:|:-------:|:--------:|
+|person collection|X|X| | |
+|person item|X| |X|X|
+|match collection|X|X| | |
+|match item|X| |X|X|
+|game collection|X|X| | |
+|game item|X| |X|X|
 
 
 ## Resources implementation
