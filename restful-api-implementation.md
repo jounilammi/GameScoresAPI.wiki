@@ -209,7 +209,7 @@ In this section you can get a maximum of <strong>14</strong> points:
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
 |Documentation fixing|Jouni|1h| 
-|API implementation|Jouni|2.5h| 
-|||| 
+|API implementation|Jouni|11h| 
+|Documentation fixing|Olli|8h| 
 |||| 
 |||| 
