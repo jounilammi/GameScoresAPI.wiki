@@ -171,6 +171,8 @@ You can get a maximum of 1.5 points in this section:
 
 :pencil2: *Add your diagrams here*
 
+
+
 ### Screen workflow
 
 ---
@@ -208,6 +210,8 @@ Draw the screen workflow of your client (which are the possible screens that you
 
 :pencil2: *Add your diagrams here*
 
+
+<img src="uploads/workflow.png"></img>
 ## Client implementation
 
 ---
