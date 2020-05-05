@@ -114,8 +114,23 @@ You can get a maximum of 2.0 points in this section:
 
 
 
-:pencil2: *Write here your text*
+:pencil2: Our client is a command prompt based client. In this client you can navigate trough options where the user is given choice to access either "Person", "Match" or "Game" resources. The user can use these resources. Example for available methods for "Person":
+1. List all persons
+2. View specific person
+3. Add person
+4. Edit person
+5. Delete person
 
+These same options are available for "Match" and "Game" also. When a list of persons or a specific person is asked by the client the requested information is gathered from the database. When a person is added, a new person is added to the database. In case of edit and delete the information is requested by using a id and the requested person is then either deleted or edited depending which of these options user chose. As previously mentioned these same options apply for "Game" and "Match". Exception for this is "List all matches", this lists only the matches that are nested with the game user is watching. This is because the "Game" and "Match" are nested. 
+
+The goal of this command prompt based application is to be a simple tool to keep track of games, matches and persons who play matches. In future the API would allow us to do operations such as listing all matches a person has played or listing all matches which are a part of a game.
+
+A use case for this application is a situation where a group of friends want to keep track of games they have played and keep a match and person record. This would allow them to review these results. For example, they play a game of chess and mark the results to the client and they can then later review the results of played matches and persons.  
+
+A use case diagram below. If a user would like to add a new game the use case would go as following: 
+Game->Add Game->Menu->Quit
+
+<img src="uploads/use_case_diagram.png"></img>
 
 
 ## Client design
