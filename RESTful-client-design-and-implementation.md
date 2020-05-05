@@ -130,6 +130,8 @@ A use case for this application is a situation where a group of friends want to 
 A use case diagram below. If a user would like to add a new game the use case would go as following: 
 Game->Add Game->Menu->Quit
 
+This uses Game resource.
+
 <img src="uploads/use_case_diagram.png"/>
 
 
