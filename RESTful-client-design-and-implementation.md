@@ -132,9 +132,7 @@ Game->Add Game->Menu->Quit
 
 This uses Game resource.
 
-<img src="uploads/use_case_diagram.png"/>
-
-<img src="uploads/use_case_diagram.png"></img>
+<img src="uploads/use_case_diagram.PNG"></img>
 
 ## Client design
 ### GUI layout
