@@ -134,6 +134,7 @@ This uses Game resource.
 
 <img src="uploads/use_case_diagram.png"/>
 
+<img src="uploads/use_case_diagram.png"></img>
 
 ## Client design
 ### GUI layout
