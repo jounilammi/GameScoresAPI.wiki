@@ -124,7 +124,7 @@ Discuss in this section the things that you would have done differently if you s
 
 During this course we have learnt a lot. The process how we would now develop a similar project would look a lot different compared to the way how we developed the current version of this API. Now we would have a lot more information about how the development progress would go and and we would know what to expect and how much time a certain steps would need. This is maybe the biggest lesson learnt "Reserve more time".
 
-We had also problems to understand nested URI's. This impacted a lot about our development progress, since it slowed it down. A use of automatically generated ID was maybe also a mistake and now we think that a use of somethings else would have had been better choice (for example, user_name for person).
+We had also problems to understand nested URI's. This impacted a lot our development progress, since it slowed it down. A use of automatically generated ID was maybe also a mistake and now we think that a use of somethings else would have had been better choice (for example, user_name for person).
 
 Now we are somewhat sure that the development of a new API would go much smoother. 
 
