@@ -324,8 +324,6 @@ and 3. Game
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|Client/Documentation|Aleksi Sierilä|10 hours|
-|Client/Documentation|Jouni Lammi|10|
-|Client/Documentation|Olli Törrönen|10|
-|Client/Documentation|||
-||||
+|Client/Documentation|Aleksi Sierilä|10 h|
+|Client/Documentation|Jouni Lammi|10 h|
+|Client/Documentation|Olli Törrönen|10 h|
