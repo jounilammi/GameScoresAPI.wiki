@@ -37,8 +37,8 @@ You can get a maximum of 15 points. Those points can only be used if the student
 # Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-||Aleksi Sierilä|| 
-||Jouni Lammi|| 
-||Olli Törrönen|| 
+||Aleksi Sierilä|1| 
+||Jouni Lammi|1| 
+||Olli Törrönen|1| 
 |||| 
 |||| 
