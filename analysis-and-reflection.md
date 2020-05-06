@@ -80,7 +80,7 @@ Explain how you would improve your RESTful API and your client application. Try 
 
 The API itself could have been done better. Some improvements we had in mind include, for example a feature in which the API would provide statistics. This information would allow the API to provide things such as how many matches a player has played, what is the most popular game etc. 
 
-The client itself is very raw and it could look prettier. In other words include a graphical interface rather than command prompt. In addition to this, since the client runs in cmd, it would have been nice that the client could have been run for example in phone or website.
+The client itself is very raw and it could look prettier. In other words include a graphical interface rather than command prompt. In addition to this, since the client runs in cmd, it would have been nice that the client could have been able to be ran, from example in phone or website.
 
 
 
