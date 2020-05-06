@@ -301,7 +301,7 @@ Detailed workflow when user adds a person
 
 :pencil2:
  
-This shows the flow when hanlding 1. Person, it is the same for 2. match 
+This shows the flow when handling 1. Person, it is the same for 2. match 
 and 3. Game
 
 <img src="uploads/client1.png"></img>
