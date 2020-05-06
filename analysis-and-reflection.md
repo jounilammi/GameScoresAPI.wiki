@@ -206,7 +206,15 @@ Make sincere comments about the course. How this course could be improved? What 
 
 ---
 
-:pencil2: *Write here your text*
+:pencil2: 
+
+We felt that the course implementation was very good. If we would have to say something to improve it would be the exercises in lovelace. The exercises were good, but the exercises in the end of each exercise module were in our opinion somewhat too hard or they missed some information/guidelines. In conclusion a more detailed explanation would have been appreciated, but we know that this might stem from the reason that we did not allocate enough time for them.
+
+Since we had problems with implementation we feel that the deadline for this could have been divided in two parts. One mid check for implementation etc.
+
+The best part of the course was the lovelace. Lovelace included a detailed guidelines for development of the API and also the exercises to support the learning. The given WIKI of the API gave a nice development curve for API development. In addition to this the course staff was very helpful during the whole course and we could have not hoped a better staff to guide us trough this course.
+
+
 
 # Project management
 ---
@@ -246,8 +254,8 @@ This section should not contain anything. Just be sure that meeting notes and re
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|||| 
-|||| 
-|||| 
+||Aleksi Sierilä|1| 
+||Jouni Lammi|1| 
+||Olli Törrönen|1| 
 |||| 
 |||| 
