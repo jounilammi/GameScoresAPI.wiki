@@ -120,7 +120,7 @@ Discuss in this section the things that you would have done differently if you s
 
 
 
-:pencil2: *Write here your text*
+:pencil2: 
 
 During this course we have learnt a lot. The process how we would now develop a similar project would look a lot different compared to the way how we developed the current version of this API. Now we would have a lot more information about how the development progress would go and and we would know what to expect and how much time a certain steps would need. This is maybe the biggest lesson learnt "Reserve more time".
 
@@ -164,7 +164,11 @@ Comment where you encountered the main difficulties while doing your project wor
 
 
 
-:pencil2: *Write here your text*
+:pencil2: 
+
+The design progress of the API and the development of the client was the easiest part of this course work. In addition to this the development of the database felt somewhat easy since the design was done well. 
+
+The hardest part was the implementation of the API.The resources were moderately challenging, but the real challenge started when we tried to make the API installable. Finally we decided to drop this idea completely since we used a lot of time trying to implement this feature. There were also challenges getting the API test's working.
 
 
 
