@@ -8,6 +8,8 @@
 <bloquote>
 List here all what can be consired as extra work.
 
+
+
 The implementation of click.command can be consider as a extra work. We got this idea from Mika's example provided in lovelace/github ( https://github.com/enkwolf/pwp-course-sensorhub-api-example/tree/master/sensorhub )
 
 The click command makes it possible to create the database tables and fill the database with sample data by using command line. Of course to be able to fill the database with the sample data the tables need to be created also in click command. 
