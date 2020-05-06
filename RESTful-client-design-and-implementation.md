@@ -171,7 +171,13 @@ You can get a maximum of 1.5 points in this section:
 
 :pencil2: *Add your diagrams here*
 
+Vague GUI layout 
 
+<img src="uploads/workflow.png"></img>
+
+Detailed GUI layout when user adds a person
+
+<img src="uploads/gui_layout_add_person.PNG"></img>
 
 ### Screen workflow
 
