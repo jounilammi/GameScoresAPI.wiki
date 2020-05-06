@@ -10,7 +10,7 @@
 </summary>
 
 <bloquote>
-In this section your group must design, implement and test a client application that uses the RESTful API implemented by you. The application MUST provide a GUI for a user to control it. If you want to implement a machine-to-machine application please contact the assistants first.  If you utilize HTML and JavaScript, it is mandatory that the HTML is contained in static files. It means that your server cannot generate HTML dynamically (using PHP or JSP).  All modifications made to the webpage must be done in the client side using javascript. Of course,  you can use anchors (<a>) to load a new URL. Please, consider  the <a href="http://en.wikipedia.org/wiki/Same_origin_policy">Same Origin Policy"</a>  because it might cause problems to your client implementation. It is recommend to host the files in a local HTTP server and not directly in your file system. We will give you more instructions in Exercise 4. 
+In this section your group must design, implement and test a client application that uses the RESTful API implemented by you. The application MUST provide a GUI for a user to control it. If you want to implement a machine-to-machine application please contact the assistants first.  If you utilize HTML and JavaScript, it is mandatory that the HTML is contained in static files. It means that your server cannot generate HTML dynamically (using PHP or JSP).  All modifications made to the webpage must be done in the client side using javascript. Of course,  you can use anchors (<a>) to load a new URL. Please, consider  the <a href="http://en.wikipedia.org/wiki/Same_origin_policy">Same Origin Policy"</a>  because it might cause problems to your client implementation. It is recommend to host the files in a local HTTP server and not directly in your file system. We will give you more instructions in Exercise 4.
 
 It is not mandatory to write code for test the application. Client testing would be considered extra work.</strong>
 <h3>CHAPTER GOALS</h3>
@@ -121,18 +121,18 @@ You can get a maximum of 2.0 points in this section:
 4. Edit person
 5. Delete person
 
-These same options are available for "Match" and "Game" also. When a list of persons or a specific person is asked by the client the requested information is gathered from the database. When a person is added, a new person is added to the database. In case of edit and delete the information is requested by using a id and the requested person is then either deleted or edited depending which of these options user chose. As previously mentioned these same options apply for "Game" and "Match". Exception for this is "List all matches", this lists only the matches that are nested with the game user is watching. This is because the "Game" and "Match" are nested. 
+These same options are available for "Match" and "Game" also. When a list of persons or a specific person is asked by the client the requested information is gathered from the database. When a person is added, a new person is added to the database. In case of edit and delete the information is requested by using a id and the requested person is then either deleted or edited depending which of these options user chose. As previously mentioned these same options apply for "Game" and "Match". Exception for this is "List all matches", this lists only the matches that are nested with the game user is watching. This is because the "Game" and "Match" are nested.
 
 The goal of this command prompt based application is to be a simple tool to keep track of games, matches and persons who play matches. In future the API would allow us to do operations such as listing all matches a person has played or listing all matches which are a part of a game.
 
-A use case for this application is a situation where a group of friends want to keep track of games they have played and keep a match and person record. This would allow them to review these results. For example, they play a game of chess and mark the results to the client and they can then later review the results of played matches and persons.  
+A use case for this application is a situation where a group of friends want to keep track of games they have played and keep a match and person record. This would allow them to review these results. For example, they play a game of chess and mark the results to the client and they can then later review the results of played matches and persons.
 
-A use case diagram below. If a user would like to add a new game the use case would go as following: 
+A use case diagram below. If a user would like to add a new game the use case would go as following:
 Game->Add Game->Menu->Quit
 
 This uses Game resource.
 
-<img src="uploads/use_case_diagram.PNG"></img>
+<img src="uploads/use_case_diagram_1.PNG"></img>
 
 ## Client design
 ### GUI layout
@@ -212,7 +212,14 @@ Draw the screen workflow of your client (which are the possible screens that you
 
 
 <img src="uploads/workflow.png"></img>
+
+Detailed workflow when user adds a person
+
+<img src="uploads/workflow_add_person.PNG"></img>
+
 ## Client implementation
+
+
 
 ---
 <details>
@@ -291,8 +298,8 @@ Draw the screen workflow of your client (which are the possible screens that you
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|Client|Aleksi Sierilä|6 hours| 
-|||| 
-|||| 
-|||| 
-|||| 
+|Client|Aleksi Sierilä|6 hours|
+||||
+||||
+||||
+||||
