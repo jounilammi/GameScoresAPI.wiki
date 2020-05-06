@@ -299,8 +299,28 @@ Detailed workflow when user adds a person
 
 ---
 
-:pencil2: *Implement your client and include a few screenshots of the final version of the client to show that meets the requirements*
+:pencil2:
+ 
+This shows the flow when hanlding 1. Person, it is the same for 2. match 
+and 3. Game
 
+<img src="uploads/client1.png"></img>
+
+<img src="uploads/client2.png"></img>
+
+<img src="uploads/client3.png"></img>
+
+<img src="uploads/client4.png"></img>
+
+<img src="uploads/client5.png"></img>
+
+<img src="uploads/client6.png"></img>
+
+<img src="uploads/client7.png"></img>
+
+<img src="uploads/client8.png"></img>
+
+<img src="uploads/client9.png"></img>
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
