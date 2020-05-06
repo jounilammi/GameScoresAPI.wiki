@@ -298,8 +298,8 @@ Detailed workflow when user adds a person
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|Client|Aleksi Sierilä|6 hours|
-||||
-||||
-||||
+|Client|Aleksi Sierilä|10 hours|
+|Client/Documentation|Aleksi Sierilä|10|
+|Client/Documentation|Olli Törrönen|10|
+|Client/Documentation|||
 ||||
