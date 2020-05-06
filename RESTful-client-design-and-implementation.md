@@ -215,7 +215,7 @@ Draw the screen workflow of your client (which are the possible screens that you
 
 Detailed workflow when user adds a person
 
-<img src="uploads/workflow_add_person.PNG"></img>
+<img src="uploads/workfloaw_add_person.PNG"></img>
 
 ## Client implementation
 
