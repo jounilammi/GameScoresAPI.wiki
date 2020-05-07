@@ -8,11 +8,6 @@
 <bloquote>
 List here all what can be consired as extra work.
 
-# Click.command
-
-The implementation of click.command can be considered as extra work. We got this idea from Mika's example provided in lovelace/github ( https://github.com/enkwolf/pwp-course-sensorhub-api-example/tree/master/sensorhub )
-
-The click command makes it possible to create the database tables and fill the database with sample data by using command line. Of course to be able to fill the database with the sample data the tables need to be created also in click command. 
 
 </bloquote>
 
@@ -33,6 +28,11 @@ You can get a maximum of 15 points. Those points can only be used if the student
 </details>
 
 ---
+## Click commands
+
+The implementation of click commands can be considered as extra work. We got this idea from Mika's example provided in lovelace/github ( https://github.com/enkwolf/pwp-course-sensorhub-api-example/tree/master/sensorhub )
+
+The click command makes it possible to create the database tables and fill the database with sample data by using command line. After setting up the project, the user can give ```flask init-db``` to initialize the database by creating the tables and ```flask testgen``` to fill the database with sample data.
 
 # Resources allocation
 |**Task** | **Student**|**Estimated time**|
