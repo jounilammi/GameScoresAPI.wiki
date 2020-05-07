@@ -171,7 +171,13 @@ You can get a maximum of 1.5 points in this section:
 
 :pencil2: *Add your diagrams here*
 
+Vague GUI layout 
 
+<img src="uploads/workflow.png"></img>
+
+Detailed GUI layout when user adds a person
+
+<img src="uploads/gui_layout_add_person.PNG"></img>
 
 ### Screen workflow
 
@@ -212,7 +218,14 @@ Draw the screen workflow of your client (which are the possible screens that you
 
 
 <img src="uploads/workflow.png"></img>
+
+Detailed workflow when user adds a person
+
+<img src="uploads/workfloaw_add_person.PNG"></img>
+
 ## Client implementation
+
+
 
 ---
 <details>
@@ -286,13 +299,31 @@ Draw the screen workflow of your client (which are the possible screens that you
 
 ---
 
-:pencil2: *Implement your client and include a few screenshots of the final version of the client to show that meets the requirements*
+:pencil2:
+ 
+This shows the flow when handling 1. Person, it is the same for 2. match 
+and 3. Game
 
+<img src="uploads/client1.png"></img>
+
+<img src="uploads/client2.png"></img>
+
+<img src="uploads/client3.png"></img>
+
+<img src="uploads/client4.png"></img>
+
+<img src="uploads/client5.png"></img>
+
+<img src="uploads/client6.png"></img>
+
+<img src="uploads/client7.png"></img>
+
+<img src="uploads/client8.png"></img>
+
+<img src="uploads/client9.png"></img>
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-|Client|Aleksi Sierilä|6 hours|
-||||
-||||
-||||
-||||
+|Client/Documentation|Aleksi Sierilä|10 h|
+|Client/Documentation|Jouni Lammi|10 h|
+|Client/Documentation|Olli Törrönen|10 h|
