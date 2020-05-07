@@ -78,7 +78,7 @@ Explain how you would improve your RESTful API and your client application. Try 
 
 :pencil2: We did not have experience with API development before this course and we had some problems in the end of the course. Especially the work that was done during deadline four and five. We think that the client was missing some possible features it could have had, which the API would have provided, for example a query of all matches a person has played would have been possible but the client is missing features which resemble the example given. The idea of the API we had and how we started to develop it, was in our opinion a good start and in addition to this we felt that this API could have some use out of this course environment.
 
-The API itself could have been done better. Some improvements we had in mind include, for example a feature in which the API would provide statistics. This information would allow the API to provide things such as how many matches a player has played, what is the most popular game etc. 
+The API itself could have been done better. Some improvements we had in mind include, for example a feature in which the API would provide statistics. This information would allow the API to provide things such as how many matches a player has played, what is the most popular game etc.
 
 The client itself is very raw and it could look prettier. In other words include a graphical interface rather than command prompt. In addition to this, since the client runs in cmd, it would have been nice that the client could have been able to be ran, from example in phone or website.
 
@@ -120,13 +120,13 @@ Discuss in this section the things that you would have done differently if you s
 
 
 
-:pencil2: 
+:pencil2:
 
 During this course we have learnt a lot. The process how we would now develop a similar project would look a lot different compared to the way how we developed the current version of this API. Now we would have a lot more information about how the development progress would go and and we would know what to expect and how much time a certain steps would need. This is maybe the biggest lesson learnt "Reserve more time".
 
 We had also problems to understand nested URI's. This impacted a lot our development progress, since it slowed it down. A use of automatically generated ID was maybe also a mistake and now we think that a use of somethings else would have had been better choice (for example, user_name for person).
 
-Now we are somewhat sure that the development of a new API would go much smoother. 
+Now we are somewhat sure that the development of a new API would go much smoother.
 
 
 ## Comments about the project
@@ -164,12 +164,15 @@ Comment where you encountered the main difficulties while doing your project wor
 
 
 
-:pencil2: 
+:pencil2:
 
-The design progress of the API and the development of the client was the easiest part of this course work. In addition to this the development of the database felt somewhat easy since the design was done well. 
+The design progress of the API and the development of the client was the easiest part of this course work. In addition to this the development of the database felt somewhat easy since the design was done well.
 
 The hardest part was the implementation of the API.The resources were moderately challenging, but the real challenge started when we tried to make the API installable. Finally we decided to drop this idea completely since we used a lot of time trying to implement this feature. There were also challenges getting the API test's working.
 
+
+Our test coverage:
+<img src="uploads/coverage.png"></img>
 
 
 ## Comments about the course
@@ -206,7 +209,7 @@ Make sincere comments about the course. How this course could be improved? What 
 
 ---
 
-:pencil2: 
+:pencil2:
 
 We felt that the course implementation was very good. If we would have to say something to improve it would be the exercises in lovelace. The exercises were good, but the exercises in the end of each exercise module were in our opinion somewhat too hard or they missed some information/guidelines. In conclusion a more detailed explanation would have been appreciated, but we know that this might stem from the reason that we did not allocate enough time for them.
 
@@ -254,8 +257,8 @@ This section should not contain anything. Just be sure that meeting notes and re
 ## Resources allocation
 |**Task** | **Student**|**Estimated time**|
 |:------: |:----------:|:----------------:|
-||Aleksi Sierilä|1| 
-||Jouni Lammi|1| 
-||Olli Törrönen|1| 
-|||| 
-|||| 
+||Aleksi Sierilä|1|
+||Jouni Lammi|1|
+||Olli Törrönen|1|
+||||
+||||
