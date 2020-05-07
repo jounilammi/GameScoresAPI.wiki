@@ -121,7 +121,7 @@ You can get a maximum of 2.0 points in this section:
 4. Edit person
 5. Delete person
 
-These same options are available for "Match" and "Game" also. When a list of persons or a specific person is asked by the client the requested information is gathered from the database. When a person is added, a new person is added to the database. In case of edit and delete the information is requested by using a id and the requested person is then either deleted or edited depending which of these options user chose. As previously mentioned these same options apply for "Game" and "Match". Exception for this is "List all matches", this lists only the matches that are nested with the game user is watching. This is because the "Game" and "Match" are nested.
+These same options are available for "Match" and "Game" also. When a list of persons or a specific person is asked by the client the requested information is gathered via the API from the database. When a person is added, a new person is added to the database. In case of edit and delete the information is requested by using a id and the requested person is then either deleted or edited depending which of these options user chose. As previously mentioned these same options apply for "Game" and "Match". Exception for this is "List all matches", this lists only the matches that are nested with the game user is watching. This is because the "Game" and "Match" are nested.
 
 The goal of this command prompt based application is to be a simple tool to keep track of games, matches and persons who play matches. In future the API would allow us to do operations such as listing all matches a person has played or listing all matches which are a part of a game.
 
